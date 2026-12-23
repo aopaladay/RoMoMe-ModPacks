@@ -8,7 +8,7 @@ Official standalone mod packs for the RoMoMe Developer Toolkit, developed by aop
 
 **Version:** 1.0.0 DEV | **Artifact:** `modpack-obfuscated.lua` | **Protection:** Luraph Obfuscator v14.9
 
-The protected script is not yet included. ModPack-001 is a separate companion to RoMoMe Core, not a replacement. The supplied screenshot shows both interfaces together, but does not establish that every individual feature has been tested.
+The protected script is included in [ModPack-001](ModPacks/ModPack-001/). ModPack-001 is a separate companion to RoMoMe Core, not a replacement. The supplied screenshot shows both interfaces together, but does not establish that every individual feature has been tested.
 
 ## Controls
 
@@ -30,4 +30,4 @@ Intended for authorized Roblox development and sandbox use. Use only in experien
 
 ## Repository layout
 
-[ModPack-001](ModPacks/ModPack-001/) contains pack-specific release information and the SHA-256 checksum for the local protected file. Additional packs can be organized under `ModPacks/`. See the [changelog](CHANGELOG.md) for version notes.
+[ModPack-001](ModPacks/ModPack-001/) contains the protected artifact, pack-specific version information and its SHA-256 checksum. Additional packs can be organized under `ModPacks/`. See the [changelog](CHANGELOG.md) for version notes.
